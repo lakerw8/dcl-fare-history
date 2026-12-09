@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30",
-  "snapshotCount": 19,
+  "generatedAt": "2026-12-08",
+  "snapshotCount": 20,
   "dateRange": {
     "from": "2026-01-19",
-    "to": "2026-11-30"
+    "to": "2026-12-08"
   },
   "years": [
     2026,
@@ -16,7 +16,7 @@
   "regions": {
     "us": {
       "label": "U.S. homeports",
-      "sailingCount": 990,
+      "sailingCount": 998,
       "months": [
         {
           "month": "2026-02",
@@ -161,8 +161,8 @@
         {
           "month": "2026-12",
           "sailingCount": 41,
-          "medianLowestFare": 3185,
-          "medianPerNight": 719,
+          "medianLowestFare": 3685,
+          "medianPerNight": 771,
           "cheapest": {
             "sailDate": "2026-12-07",
             "ship": "Disney Wonder",
@@ -175,22 +175,22 @@
         {
           "month": "2027-01",
           "sailingCount": 49,
-          "medianLowestFare": 2049,
-          "medianPerNight": 503,
+          "medianLowestFare": 2108,
+          "medianPerNight": 512,
           "cheapest": {
-            "sailDate": "2027-01-22",
+            "sailDate": "2027-01-25",
             "ship": "Disney Wonder",
-            "nights": 3,
+            "nights": 4,
             "homeport": "San Diego",
-            "price": 1232,
-            "perNight": 411
+            "price": 1295,
+            "perNight": 324
           }
         },
         {
           "month": "2027-02",
           "sailingCount": 42,
-          "medianLowestFare": 2320,
-          "medianPerNight": 566,
+          "medianLowestFare": 2310,
+          "medianPerNight": 543,
           "cheapest": {
             "sailDate": "2027-02-19",
             "ship": "Disney Wonder",
@@ -217,22 +217,22 @@
         {
           "month": "2027-04",
           "sailingCount": 42,
-          "medianLowestFare": 2939,
-          "medianPerNight": 690,
+          "medianLowestFare": 2851,
+          "medianPerNight": 687,
           "cheapest": {
-            "sailDate": "2027-04-19",
-            "ship": "Disney Wonder",
-            "nights": 4,
-            "homeport": "San Diego",
-            "price": 1882,
-            "perNight": 471
+            "sailDate": "2027-04-02",
+            "ship": "Disney Dream",
+            "nights": 3,
+            "homeport": "Fort Lauderdale",
+            "price": 1535,
+            "perNight": 512
           }
         },
         {
           "month": "2027-05",
           "sailingCount": 30,
           "medianLowestFare": 3257,
-          "medianPerNight": 708,
+          "medianPerNight": 700,
           "cheapest": {
             "sailDate": "2027-05-06",
             "ship": "Disney Wonder",
@@ -258,9 +258,9 @@
         },
         {
           "month": "2027-07",
-          "sailingCount": 25,
-          "medianLowestFare": 4130,
-          "medianPerNight": 889,
+          "sailingCount": 27,
+          "medianLowestFare": 4162,
+          "medianPerNight": 892,
           "cheapest": {
             "sailDate": "2027-07-30",
             "ship": "Disney Dream",
@@ -280,15 +280,15 @@
             "ship": "Disney Dream",
             "nights": 3,
             "homeport": "Port Canaveral",
-            "price": 2063,
-            "perNight": 688
+            "price": 2069,
+            "perNight": 690
           }
         },
         {
           "month": "2027-09",
-          "sailingCount": 31,
-          "medianLowestFare": 2478,
-          "medianPerNight": 613,
+          "sailingCount": 32,
+          "medianLowestFare": 2498,
+          "medianPerNight": 616,
           "cheapest": {
             "sailDate": "2027-09-30",
             "ship": "Disney Magic",
@@ -300,9 +300,9 @@
         },
         {
           "month": "2027-10",
-          "sailingCount": 46,
-          "medianLowestFare": 2714,
-          "medianPerNight": 636,
+          "sailingCount": 45,
+          "medianLowestFare": 2702,
+          "medianPerNight": 628,
           "cheapest": {
             "sailDate": "2027-10-01",
             "ship": "Disney Wonder",
@@ -314,9 +314,9 @@
         },
         {
           "month": "2027-11",
-          "sailingCount": 39,
-          "medianLowestFare": 3053,
-          "medianPerNight": 702,
+          "sailingCount": 42,
+          "medianLowestFare": 3090,
+          "medianPerNight": 701,
           "cheapest": {
             "sailDate": "2027-11-12",
             "ship": "Disney Wonder",
@@ -328,16 +328,16 @@
         },
         {
           "month": "2027-12",
-          "sailingCount": 44,
-          "medianLowestFare": 3867,
-          "medianPerNight": 819,
+          "sailingCount": 47,
+          "medianLowestFare": 3570,
+          "medianPerNight": 806,
           "cheapest": {
-            "sailDate": "2027-12-15",
-            "ship": "Disney Wonder",
-            "nights": 4,
-            "homeport": "San Diego",
-            "price": 2053,
-            "perNight": 513
+            "sailDate": "2027-12-10",
+            "ship": "Disney Dream",
+            "nights": 3,
+            "homeport": "Fort Lauderdale",
+            "price": 2002,
+            "perNight": 667
           }
         },
         {
@@ -545,8 +545,8 @@
         {
           "month": "2026-12",
           "sailingCount": 9,
-          "medianLowestFare": 1920,
-          "medianPerNight": 575,
+          "medianLowestFare": 1742,
+          "medianPerNight": 559,
           "cheapest": {
             "sailDate": "2026-12-07",
             "ship": "Disney Adventure",
@@ -559,15 +559,15 @@
         {
           "month": "2027-01",
           "sailingCount": 8,
-          "medianLowestFare": 1183,
-          "medianPerNight": 328,
+          "medianLowestFare": 1138,
+          "medianPerNight": 321,
           "cheapest": {
-            "sailDate": "2027-01-04",
+            "sailDate": "2027-01-18",
             "ship": "Disney Adventure",
             "nights": 3,
             "homeport": "Singapore",
-            "price": 962,
-            "perNight": 321
+            "price": 884,
+            "perNight": 295
           }
         },
         {
@@ -587,7 +587,7 @@
         {
           "month": "2027-03",
           "sailingCount": 9,
-          "medianLowestFare": 1179,
+          "medianLowestFare": 1157,
           "medianPerNight": 321,
           "cheapest": {
             "sailDate": "2027-03-01",
@@ -601,43 +601,43 @@
         {
           "month": "2027-04",
           "sailingCount": 9,
-          "medianLowestFare": 1508,
-          "medianPerNight": 386,
+          "medianLowestFare": 1142,
+          "medianPerNight": 327,
           "cheapest": {
-            "sailDate": "2027-04-05",
+            "sailDate": "2027-04-19",
             "ship": "Disney Adventure",
             "nights": 3,
             "homeport": "Singapore",
-            "price": 1158,
-            "perNight": 386
+            "price": 884,
+            "perNight": 295
           }
         },
         {
           "month": "2027-05",
           "sailingCount": 9,
-          "medianLowestFare": 1407,
-          "medianPerNight": 401,
+          "medianLowestFare": 1124,
+          "medianPerNight": 295,
           "cheapest": {
             "sailDate": "2027-05-10",
             "ship": "Disney Adventure",
             "nights": 3,
             "homeport": "Singapore",
-            "price": 1158,
-            "perNight": 386
+            "price": 884,
+            "perNight": 295
           }
         },
         {
           "month": "2027-06",
           "sailingCount": 8,
-          "medianLowestFare": 1473,
-          "medianPerNight": 416,
+          "medianLowestFare": 1254,
+          "medianPerNight": 323,
           "cheapest": {
-            "sailDate": "2027-06-28",
+            "sailDate": "2027-06-07",
             "ship": "Disney Adventure",
             "nights": 3,
             "homeport": "Singapore",
-            "price": 1247,
-            "perNight": 416
+            "price": 968,
+            "perNight": 323
           }
         },
         {
@@ -728,7 +728,7 @@
     },
     "other": {
       "label": "Other homeports",
-      "sailingCount": 237,
+      "sailingCount": 229,
       "months": [
         {
           "month": "2026-01",
@@ -873,15 +873,15 @@
         {
           "month": "2026-12",
           "sailingCount": 6,
-          "medianLowestFare": 3198,
-          "medianPerNight": 699,
+          "medianLowestFare": 3358,
+          "medianPerNight": 675,
           "cheapest": {
-            "sailDate": "2026-12-04",
-            "ship": "Disney Dream",
-            "nights": 3,
+            "sailDate": "2026-12-09",
+            "ship": "Disney Magic",
+            "nights": 4,
             "homeport": "",
-            "price": 1828,
-            "perNight": 609
+            "price": 1810,
+            "perNight": 453
           }
         },
         {
@@ -928,9 +928,9 @@
         },
         {
           "month": "2027-07",
-          "sailingCount": 16,
-          "medianLowestFare": 4703,
-          "medianPerNight": 697,
+          "sailingCount": 14,
+          "medianLowestFare": 4732,
+          "medianPerNight": 676,
           "cheapest": {
             "sailDate": "2027-07-30",
             "ship": "Disney Magic",
@@ -944,7 +944,7 @@
           "month": "2027-08",
           "sailingCount": 16,
           "medianLowestFare": 3990,
-          "medianPerNight": 608,
+          "medianPerNight": 612,
           "cheapest": {
             "sailDate": "2027-08-20",
             "ship": "Disney Wish",
@@ -956,9 +956,9 @@
         },
         {
           "month": "2027-09",
-          "sailingCount": 10,
-          "medianLowestFare": 3842,
-          "medianPerNight": 565,
+          "sailingCount": 9,
+          "medianLowestFare": 3871,
+          "medianPerNight": 553,
           "cheapest": {
             "sailDate": "2027-09-20",
             "ship": "Disney Wonder",
@@ -970,44 +970,44 @@
         },
         {
           "month": "2027-10",
-          "sailingCount": 1,
-          "medianLowestFare": 5504,
-          "medianPerNight": 786,
+          "sailingCount": 2,
+          "medianLowestFare": 4652,
+          "medianPerNight": 773,
           "cheapest": {
-            "sailDate": "2027-10-24",
+            "sailDate": "2027-10-03",
             "ship": "Disney Wish",
-            "nights": 7,
+            "nights": 5,
             "homeport": "",
-            "price": 5504,
-            "perNight": 786
+            "price": 3800,
+            "perNight": 760
           }
         },
         {
           "month": "2027-11",
-          "sailingCount": 4,
-          "medianLowestFare": 3717,
-          "medianPerNight": 680,
+          "sailingCount": 1,
+          "medianLowestFare": 2704,
+          "medianPerNight": 541,
           "cheapest": {
-            "sailDate": "2027-11-19",
-            "ship": "Disney Dream",
-            "nights": 3,
-            "homeport": "",
-            "price": 2170,
-            "perNight": 723
+            "sailDate": "2027-11-28",
+            "ship": "Disney Fantasy",
+            "nights": 5,
+            "homeport": "Port Canaveral ending San Juan",
+            "price": 2704,
+            "perNight": 541
           }
         },
         {
           "month": "2027-12",
-          "sailingCount": 4,
-          "medianLowestFare": 2137,
-          "medianPerNight": 697,
+          "sailingCount": 1,
+          "medianLowestFare": 66034,
+          "medianPerNight": 13207,
           "cheapest": {
-            "sailDate": "2027-12-10",
-            "ship": "Disney Dream",
-            "nights": 3,
+            "sailDate": "2027-12-18",
+            "ship": "Disney Believe",
+            "nights": 5,
             "homeport": "",
-            "price": 2002,
-            "perNight": 667
+            "price": 66034,
+            "perNight": 13207
           }
         },
         {
@@ -1031,114 +1031,121 @@
     {
       "ship": "Disney Magic",
       "region": "us",
-      "sailingCount": 88,
-      "medianLowestFare": 2367,
-      "medianPerNight": 472
+      "sailingCount": 87,
+      "medianLowestFare": 2361,
+      "medianPerNight": 470
     },
     {
       "ship": "Disney Wonder",
       "region": "us",
-      "sailingCount": 119,
+      "sailingCount": 118,
       "medianLowestFare": 1946,
-      "medianPerNight": 503
+      "medianPerNight": 502
     },
     {
       "ship": "Disney Fantasy",
       "region": "us",
       "sailingCount": 157,
-      "medianLowestFare": 3237,
-      "medianPerNight": 661
+      "medianLowestFare": 3248,
+      "medianPerNight": 662
     },
     {
       "ship": "Disney Dream",
       "region": "us",
-      "sailingCount": 163,
-      "medianLowestFare": 2402,
-      "medianPerNight": 688
+      "sailingCount": 169,
+      "medianLowestFare": 2377,
+      "medianPerNight": 682
     },
     {
       "ship": "Disney Treasure",
       "region": "us",
-      "sailingCount": 111,
-      "medianLowestFare": 4866,
-      "medianPerNight": 698
+      "sailingCount": 115,
+      "medianLowestFare": 4829,
+      "medianPerNight": 691
     },
     {
       "ship": "Disney Destiny",
       "region": "us",
-      "sailingCount": 158,
-      "medianLowestFare": 3522,
-      "medianPerNight": 743
+      "sailingCount": 159,
+      "medianLowestFare": 3514,
+      "medianPerNight": 740
     },
     {
       "ship": "Disney Believe",
       "region": "us",
-      "sailingCount": 29,
-      "medianLowestFare": 3644,
-      "medianPerNight": 765
+      "sailingCount": 28,
+      "medianLowestFare": 3634,
+      "medianPerNight": 760
     },
     {
       "ship": "Disney Wish",
       "region": "us",
       "sailingCount": 165,
       "medianLowestFare": 2792,
-      "medianPerNight": 813
+      "medianPerNight": 815
     },
     {
       "ship": "Disney Adventure",
       "region": "singapore",
       "sailingCount": 188,
-      "medianLowestFare": 1534,
-      "medianPerNight": 424
+      "medianLowestFare": 1504,
+      "medianPerNight": 416
+    },
+    {
+      "ship": "Disney Treasure",
+      "region": "other",
+      "sailingCount": 4,
+      "medianLowestFare": 3672,
+      "medianPerNight": 525
     },
     {
       "ship": "Disney Magic",
       "region": "other",
-      "sailingCount": 54,
-      "medianLowestFare": 3838,
-      "medianPerNight": 573
+      "sailingCount": 55,
+      "medianLowestFare": 3819,
+      "medianPerNight": 569
     },
     {
       "ship": "Disney Fantasy",
       "region": "other",
       "sailingCount": 17,
-      "medianLowestFare": 2577,
-      "medianPerNight": 602
+      "medianLowestFare": 2574,
+      "medianPerNight": 595
     },
     {
       "ship": "Disney Wonder",
       "region": "other",
-      "sailingCount": 45,
-      "medianLowestFare": 4347,
-      "medianPerNight": 621
-    },
-    {
-      "ship": "Disney Treasure",
-      "region": "other",
-      "sailingCount": 8,
-      "medianLowestFare": 4442,
-      "medianPerNight": 635
+      "sailingCount": 46,
+      "medianLowestFare": 4375,
+      "medianPerNight": 625
     },
     {
       "ship": "Disney Destiny",
       "region": "other",
-      "sailingCount": 18,
-      "medianLowestFare": 3171,
-      "medianPerNight": 702
-    },
-    {
-      "ship": "Disney Dream",
-      "region": "other",
-      "sailingCount": 48,
-      "medianLowestFare": 2890,
-      "medianPerNight": 756
+      "sailingCount": 17,
+      "medianLowestFare": 3127,
+      "medianPerNight": 683
     },
     {
       "ship": "Disney Wish",
       "region": "other",
       "sailingCount": 47,
       "medianLowestFare": 3410,
-      "medianPerNight": 786
+      "medianPerNight": 781
+    },
+    {
+      "ship": "Disney Dream",
+      "region": "other",
+      "sailingCount": 42,
+      "medianLowestFare": 3720,
+      "medianPerNight": 790
+    },
+    {
+      "ship": "Disney Believe",
+      "region": "other",
+      "sailingCount": 1,
+      "medianLowestFare": 66034,
+      "medianPerNight": 13207
     }
   ]
 }
