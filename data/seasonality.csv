@@ -9,19 +9,19 @@ us,2026-08,19,3521,800,Disney Wish,2026-08-21,3,Port Canaveral,2204
 us,2026-09,15,2724,602,Disney Wish,2026-09-11,3,Port Canaveral,2258
 us,2026-10,35,2450,557,Disney Wonder,2026-10-18,4,San Diego,1549
 us,2026-11,27,2720,625,Disney Wonder,2026-11-05,4,San Diego,1553
-us,2026-12,34,3902,804,Disney Wonder,2026-12-07,4,San Diego,1545
-us,2027-01,49,2140,521,Disney Wonder,2027-01-25,4,San Diego,1295
-us,2027-02,42,2303,530,Disney Wonder,2027-02-19,3,San Diego,1228
-us,2027-03,50,2826,716,Disney Wonder,2027-03-05,3,San Diego,1274
-us,2027-04,43,2859,686,Disney Dream,2027-04-02,3,Fort Lauderdale,1535
-us,2027-05,30,3257,701,Disney Wonder,2027-05-06,4,San Diego,1731
+us,2026-12,26,3124,690,Disney Wonder,2026-12-07,4,San Diego,1545
+us,2027-01,48,2266,524,Disney Wonder,2027-01-25,4,San Diego,1295
+us,2027-02,42,2324,538,Disney Wonder,2027-02-19,3,San Diego,1228
+us,2027-03,50,2699,688,Disney Wonder,2027-03-05,3,San Diego,1274
+us,2027-04,43,2859,679,Disney Dream,2027-04-02,3,Fort Lauderdale,1535
+us,2027-05,30,3267,701,Disney Wonder,2027-05-06,4,San Diego,1731
 us,2027-06,23,4172,885,Disney Dream,2027-06-04,3,Port Canaveral,2627
 us,2027-07,27,4162,894,Disney Dream,2027-07-30,3,Port Canaveral,2657
 us,2027-08,25,3049,696,Disney Dream,2027-08-27,3,Port Canaveral,2069
 us,2027-09,31,2478,615,Disney Magic,2027-09-30,3,San Diego,1776
-us,2027-10,46,2714,636,Disney Wonder,2027-10-01,3,San Diego,1797
+us,2027-10,47,2726,644,Disney Wonder,2027-10-01,3,San Diego,1797
 us,2027-11,42,3090,701,Disney Wonder,2027-11-12,3,San Diego,1839
-us,2027-12,48,3710,809,Disney Dream,2027-12-10,3,Fort Lauderdale,2002
+us,2027-12,47,3570,806,Disney Dream,2027-12-10,3,Fort Lauderdale,2002
 us,2028-01,54,2362,597,Disney Dream,2028-01-07,3,Fort Lauderdale,1690
 us,2028-02,51,2680,658,Disney Wonder,2028-02-01,3,San Diego,1401
 us,2028-03,54,3307,771,Disney Wonder,2028-03-13,3,San Diego,1497
@@ -59,12 +59,13 @@ other,2026-08,23,4166,849,Disney Wish,2026-08-31,4,,2265
 other,2026-09,24,2716,643,Disney Magic,2026-09-28,3,,1635
 other,2026-10,12,2482,650,Disney Dream,2026-10-19,4,,1820
 other,2026-11,23,2745,572,Disney Wonder,2026-11-02,3,,1269
-other,2026-12,13,3490,698,Disney Wonder,2026-12-15,3,,1773
+other,2026-12,21,4519,937,Disney Wonder,2026-12-15,3,,1773
+other,2027-01,1,2140,535,Disney Magic,2027-01-03,4,,2140
 other,2027-05,9,3969,567,Disney Magic,2027-05-20,7,Vancouver,3409
 other,2027-06,11,4501,643,Disney Magic,2027-06-03,7,Vancouver,4039
-other,2027-07,14,4732,676,Disney Magic,2027-07-30,6,Vancouver,3885
-other,2027-08,16,3990,626,Disney Wish,2027-08-27,3,Southampton,3453
-other,2027-09,10,3862,565,Disney Wonder,2027-09-20,4,Vancouver,1716
-other,2027-10,1,4770,954,Disney Wish,2027-10-19,5,,4770
+other,2027-07,14,4718,674,Disney Magic,2027-07-30,6,Vancouver,3885
+other,2027-08,16,3990,612,Disney Wish,2027-08-27,3,Southampton,3453
+other,2027-09,10,3918,573,Disney Wonder,2027-09-20,4,Vancouver,1716
 other,2027-11,1,2704,541,Disney Fantasy,2027-11-28,5,Port Canaveral ending San Juan,2704
+other,2027-12,1,66034,13207,Disney Believe,2027-12-18,5,,66034
 other,2028-04,1,3299,550,Disney Fantasy,2028-04-23,6,Fort Lauderdale ending San Juan,3299
